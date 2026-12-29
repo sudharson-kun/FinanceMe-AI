@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #f4f6ff;
+  background: #080b16;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --fm-bg: #080b16;
+  --fm-surface: rgba(20, 26, 48, 0.68);
+  --fm-surface-strong: rgba(25, 32, 58, 0.88);
+  --fm-border: rgba(160, 174, 230, 0.13);
+  --fm-text: #f4f6ff;
+  --fm-muted: #929bb8;
+  --fm-accent: #9b8cff;
+  --fm-accent-2: #54c8ff;
+  --fm-success: #43dfb0;
+  --fm-danger: #ff718c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(111, 87, 255, 0.16), transparent 35%),
+    radial-gradient(ellipse at 88% 80%, rgba(43, 160, 255, 0.10), transparent 35%),
+    #080b16;
+  color: var(--fm-text);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: rgba(155, 140, 255, 0.35);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(155, 140, 255, 0.3);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(155, 140, 255, 0.55);
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+    overflow-wrap: break-word;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px; /* stops iPhone zoom on tap */
+  }
+
+  ::-webkit-scrollbar {
+    width: 3px;
+    height: 3px;
+  }
+}

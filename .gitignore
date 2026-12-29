@@ -1,0 +1,21 @@
+# React / Node
+**/node_modules/
+**/dist/
+
+# Java / Maven
+**/target/
+*.class
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+**/application-local.properties
+**/application-secret.properties
+
+# IDE and logs
+.idea/
+.vscode/
+*.log
